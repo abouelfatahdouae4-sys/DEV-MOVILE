@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "329923346165",
+    "project_id": "smartnutritionapp-f8d45",
+    "storage_bucket": "smartnutritionapp-f8d45.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:329923346165:android:695a69d9258e6badc74fbc",
+        "android_client_info": {
+          "package_name": "com.example.myapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD2zNtmLKRw8wBPpJDW5UjX9fMT8K67zpU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

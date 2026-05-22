@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">SmartNutrition App</string>
+    <string name="error_user_data_not_found">Erreur : Données utilisateur introuvables</string>
+    <string name="analysis_server">Analyse du Serveur</string>
+    <string name="status_underweight">Maigreur</string>
+    <string name="status_normal">Normal</string>
+    <string name="status_overweight">Surpoids</string>
+    <string name="status_obese">Obésité</string>
+    <string name="logout">Déconnexion</string>
+    <string name="next">Suivant</string>
+    <string name="see_results">Voir les résultats</string>
+    <string name="choose_answer">Veuillez choisir une réponse</string>
+
+    <string name="advice_underweight">Votre IMC indique une maigreur. Il est recommandé d\'augmenter votre apport calorique avec des aliments denses en nutriments et riches en protéines.</string>
+    <string name="advice_normal">Votre IMC est dans la zone normale. Continuez à maintenir une alimentation équilibrée et une activité physique régulière.</string>
+    <string name="advice_overweight">Votre IMC indique un surpoids. Essayez de réduire la consommation de sucres ajoutés et de graisses saturées, et augmentez votre activité physique.</string>
+    <string name="advice_obese">Votre IMC indique une obésité. Il est conseillé de consulter un nutritionniste et de mettre en place un programme d\'exercices réguliers tout en réduisant les calories.</string>
+</resources>
